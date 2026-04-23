@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa do Aprendiz Cidadão</title>
+<link rel="stylesheet" href="./CSS/style.css">
+
+</head>
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="fechar" onclick="fecharModal()">&times;</span>
+        <div id="conteudo-modal">
+            <!-- conteúdo será inserido aqui -->
+        </div>
+    </div>
+</div>
+<body>
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="fechar" onclick="fecharModal()">&times;</span>
+        <div id="conteudo-modal"></div>
+    </div>
+</div>
+<header>
+<div class="container header-flex">
+    <div class="cac-img">
+        <img src="./images/b01b45_0decce350e8a4d978a11888a655e84ee~mv2.png" alt="Alunos em aula">
+    </div>
+    <h1>Casa do Aprendiz Cidadão</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#cursos">Cursos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container hero-flex">
+
+        <div class="hero-text">
+            <h2>Formando cidadãos para o futuro</h2>
+            <p>Capacitação profissional e desenvolvimento pessoal para jovens.</p>
+            <a href="#cursos" class="btn">Conheça nossos cursos</a>
+        </div>
+
+        <div class="hero-img">
+            <img src="./images/b01b45_9aa1321512ca4887b7190653ac9581f5~mv2.jpg" alt="Alunos em aula">
+        </div>
+
+    </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+<div class="container sobre">
+    <h2>Quem Somos</h2>
+    <p>
+        A Casa do Aprendiz Cidadão de Presidente Prudente é uma instituição dedicada à formação e ao desenvolvimento de jovens, com foco na preparação para o mercado de trabalho e no fortalecimento da cidadania. Atuando com responsabilidade social, a organização busca oferecer oportunidades reais de crescimento pessoal e profissional, especialmente para aqueles que estão em busca do primeiro emprego.
+        
+        Por meio de cursos de capacitação, atividades práticas e orientação profissional, a instituição promove o desenvolvimento de habilidades técnicas e comportamentais essenciais, como comunicação, trabalho em equipe, organização e ética. Além disso, incentiva valores fundamentais como respeito, responsabilidade e compromisso com a comunidade.
+        
+        Com uma equipe de profissionais qualificados e um ambiente acolhedor, a Casa do Aprendiz Cidadão se posiciona como um espaço de transformação, onde o aprendizado vai além da sala de aula e contribui diretamente para a construção de um futuro mais promissor para seus alunos.
+        
+        Ao longo de sua atuação, a instituição tem impactado positivamente a vida de diversos jovens, auxiliando na inserção no mercado de trabalho e no desenvolvimento de cidadãos mais conscientes, preparados e confiantes para os desafios da vida profissional e social.
+        </p>
+</div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<div class="box">
+    <h3>Formação Completa</h3>
+    <p>
+        Oferecemos uma formação que vai além do conteúdo técnico, integrando
+        desenvolvimento pessoal, ética profissional e preparação para os desafios
+        do mercado de trabalho. Nosso objetivo é formar profissionais completos,
+        conscientes e preparados para atuar com responsabilidade.
+    </p>
+</div>
+
+<div class="box">
+    <h3>Inclusão e Oportunidade</h3>
+    <p>
+        Promovemos a inclusão social por meio da educação, oferecendo oportunidades
+        reais para jovens ingressarem no mercado de trabalho. Acreditamos no potencial
+        de cada aluno e trabalhamos para transformar realidades através do conhecimento.
+    </p>
+</div>
+
+<div class="box">
+    <h3>Ensino Prático e Atualizado</h3>
+    <p>
+        Nossos cursos são desenvolvidos com foco na prática e nas exigências atuais
+        do mercado, proporcionando uma aprendizagem dinâmica, eficiente e alinhada
+        às necessidades profissionais.
+    </p>
+</div>
+
+<!-- CURSOS INTERATIVOS -->
+<section id="cursos">
+    <div class="container" dysplay="flex" flex-direction="column" align-items="center">
+        <h2>Cursos Disponíveis</h2>
+    
+        <div class="cards">
+    
+            <div class="card">
+                <div class="inf-img">
+                    <img src="./images/wipperfuerth-classroom-1167525_640.jpg" alt="Alunos em aula">
+                </div>
+                <h3>Informática Básica</h3>
+                
+                <button onclick="abrirModal('info')">Ver detalhes</button>
+                    
+
+            </div>
+    
+            <div class="card">
+                <div class="adm-img">
+                    <img src="./images/5317367-cheques-2672195_640.jpg" alt="Alunos em aula">
+                </div>
+                <h3>Administração</h3>
+                <button onclick="abrirModal('adm')">Ver detalhes</button>
+            </div>
+    
+            <div class="card">
+                <div class="atd-img">
+                    <img src="./images/telesolutionscallcentr-call-center-8754751_640.jpg" alt="Alunos em aula">
+                </div>
+                <h3>Atendimento ao Cliente</h3>
+                <button onclick="abrirModal('atendimento')">Ver detalhes</button>
+            </div>
+    
+        </div>
+    </div>
+    </section>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Quer fazer parte?</h2>
+    <p>Entre em contato e comece sua jornada profissional hoje mesmo.</p>
+</section>
+
+<!-- FOOTER -->
+<footer id="contato" >
+    <p>Contato: (18) 3222-7099</p>
+    <p>Endereço: R. Domingos de Moraes, 500 - Jardim Bela Daria, Pres. Prudente - SP, 19013-180</p>
+    <h3> VEJA NOSSAS REDES SOCIAIS!!!</h3>
+    <div class="redes-sociais">
+
+        <a href="https://www.facebook.com/casadoaprendizcidadao" target="_blank" class="social-circle facebook">
+            <svg viewBox="0 0 24 24">
+                <path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5c0-2.5 1.5-4 3.8-4 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.5V12H17l-.4 3h-2.7v7A10 10 0 0 0 22 12z"/>
+            </svg>
+        </a>
+    
+        <a href="https://www.instagram.com/cacpp" target="_blank" class="social-circle instagram">
+            <svg viewBox="0 0 24 24">
+                <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm6.5-.8a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+            </svg>
+        </a>
+    
+        <a href="https://br.linkedin.com/company/cacpp" target="_blank" class="social-circle linkedin">
+            <svg viewBox="0 0 24 24">
+                <path d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.1c.5-1 1.8-2.2 3.7-2.2 4 0 4.7 2.6 4.7 6V24h-4v-7c0-1.7 0-3.8-2.3-3.8-2.3 0-2.7 1.8-2.7 3.7V24h-4V8z"/>
+            </svg>
+        </a>
+    
+    </div>
+</footer>
+<script src="./JS/script.js"></script>
+</body>
+</html>
